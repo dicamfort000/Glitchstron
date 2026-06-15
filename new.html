@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitchstron — Новинки ігор</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="display: flex; flex-direction: column; min-height: 100vh; margin: 0; background-color: #080a10;">
+
+    <!-- Шапка сайту -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-gamepad"></i> GLITCH<span>STRON</span></a>
+            <nav class="navigation">
+                <a href="index.html" class="nav-link">Головна</a>
+                
+                <a href="promotions.html" class="nav-link">Акції</a>
+                <a href="new.html" class="nav-link active">Новинки</a>
+                <a href="about.html" class="nav-link">Про нас</a>
+                <a href="contacts.html" class="nav-link">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <button class="action-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="action-btn cart-btn">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="action-btn"><i class="fa-regular fa-user"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Головний контент сторінки Новинок -->
+    <main class="new-games-page" style="flex: 1; padding: 40px 5%; display: flex; flex-direction: column; align-items: center;">
+        
+        <div class="category-title-container" style="text-align: center; margin-bottom: 40px; width: 100%;">
+            <h1 style="font-size: 2.5rem; color: #fff; text-transform: uppercase; letter-spacing: 2px; margin: 0; font-weight: 800;">
+                <i class="fa-solid fa-clock-rotate-left" style="color: #00cec9; margin-right: 15px;"></i> Хронологічний Каталог Ігор
+            </h1>
+            <p style="color: #b2bec3; margin-top: 10px; font-size: 1.1rem;">Величезний список ігор, відсортований від найсвіжіших релізів до легендарної класики!</p>
+        </div>
+
+        <!-- Загальна сітка ігор (Сортування: Від нових до старих) -->
+        <div class="games-grid" style="width: 100%; max-width: 1200px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 30px; margin-bottom: 50px;">
+            
+            <!-- ========================================== -->
+            <!-- === СУЧАСНІ РЕЛІЗИ ТА НОВИНКИ (2024-2025) === -->
+            <!-- ========================================== -->
+            
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1643320/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">S.T.A.L.K.E.R. 2: Heart of Chornobyl</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">899 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Space Marine 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1399 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Helldivers 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1199 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Palworld</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">599 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2321470/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Tekken 8</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1499 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Apex Legends</h3>
+                    <p class="game-platform-3">PC &bull; Безкоштовно</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">0 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344520/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">EA Sports FC 24</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1699 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2054970/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Dragon's Dogma 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1599 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817070/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Sons of the Forest</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">599 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1422450/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Dead Island 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">899 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- === ЗОЛОТІ ХІТИ ТА ЕКШНИ (2022-2023) === -->
+            <!-- ========================================== -->
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2519060/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Call of Duty: Modern Warfare III</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1299 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Baldur's Gate 3</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1199 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1849250/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Need for Speed Unbound</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">550 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Total War: Warhammer III</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">899 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1938090/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Call of Duty: Modern Warfare II</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1199 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Alan Wake 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1250 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Resident Evil 4 (Remake)</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">999 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Elden Ring</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1399 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794930/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Lego Star Wars: The Skywalker Saga</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">699 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1496790/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Gotham Knights</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">799 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">God of War (PC)</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">899 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Monster Hunter Rise</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">650 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1811260/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">EA Sports WRC</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">999 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1326470/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Sons of the Forest</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">599 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151640/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Horizon Forbidden West</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">1399 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Vampire Survivors</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">150 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569040/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">The Callisto Protocol</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">899 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1332010/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Stray</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">499 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466860/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Age of Empires IV</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">599 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Forza Horizon 5</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">699 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- === ЛЕГЕНДИ ТА ОНЛАЙН ПРОЄКТИ (2018-2021) === -->
+            <!-- ========================================== -->
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Far Cry 6</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">550 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Red Dead Redemption 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">699 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Cyberpunk 2077</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">799 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/782330/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Doom Eternal</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">450 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250410/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Microsoft Flight Simulator</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">999 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Crusader Kings III</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">550 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Monster Hunter: World</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">490 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/508440/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Totally Accurate Battle Simulator</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">250 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Sekiro: Shadows Die Twice</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">899 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Metro Exodus</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">399 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Among Us</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">99 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Raft</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">379 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Terraria</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">229 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/397540/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Borderlands 3</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">499 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/860510/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Little Nightmares II</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">399 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/519860/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Dying Light 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">899 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Counter-Strike 2</h3>
+                    <p class="game-platform-3">PC &bull; Безкоштовно</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">0 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172620/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Sea of Thieves</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">599 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- === НЕСТАРІЮЧА ПЕРЕВІРЕНА КЛАСИКА (2012-2017) === -->
+            <!-- ========================================== -->
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Sid Meier’s Civilization VI</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">450 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281990/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Stellaris</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">399 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Fallout 4</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">400 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268500/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">XCOM 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">299 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Rust</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">499 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222670/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">The Sims 4</h3>
+                    <p class="game-platform-3">PC &bull; Безкоштовно</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">0 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/244850/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Space Engineers</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">350 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">RimWorld</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">499 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/107410/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Arma 3</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">450 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/227300/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Euro Truck Simulator 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">299 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Grand Theft Auto V</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">499 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">The Witcher 3: Wild Hunt</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">399 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">BeamNG.drive</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">450 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221100/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">DayZ</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">699 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252950/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Rocket League</h3>
+                    <p class="game-platform-3">PC &bull; Безкоштовно</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">0 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4000/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Garry's Mod</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">169 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Left 4 Dead 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">169 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Borderlands 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">279 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/218620/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Payday 2</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">169 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204360/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Castle Crashers</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">169 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/306130/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">The Elder Scrolls V: Skyrim</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">599 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://store-images.s-microsoft.com/image/apps.62247.13837214038687372.c382b60a-1f0d-46b1-93fe-9bb881fe51fe.a8218b7c-631e-4a2f-85b5-81a3627719b4');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Call of Duty: Modern Warfare 3 (2011)</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">399 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/10180/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Call of Duty: Modern Warfare 2 (2009)</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">350 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22370/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Fallout 3</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">250 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Підвал сайту -->
+    <footer class="footer" style="margin-top: auto;">
+        <div class="footer-container">
+            <div class="footer-col footer-about">
+                <a href="#" class="logo"><i class="fa-solid fa-gamepad"></i>GLITCH <span>STRON</span></a>
+                <p class="footer-text">Найкращий магазин ігор для справжніх геймерів! Ліцензійні ключі, низькі ціни та миттєва доставка.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>НАВІГАЦІЯ</h3>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="promotions.html">Акції</a></li>
+                    <li><a href="new.html">Новинки</a></li>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>ДОПОМОГА</h3>
+                <ul>
+                    <li><a href="#">Підтримка</a></li>
+                    <li><a href="#">Доставка і оплата</a></li>
+                    <li><a href="#">Повернення</a></li>
+                    <li><a href="#">Гарантія</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contacts">
+                <h3>КОНТАКТИ</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i> +380 99 123 45 67</li>
+                    <li><i class="fa-solid fa-envelope"></i> support@glitchstron.ua</li>
+                    <li><i class="fa-solid fa-location-dot"></i> м. Київ, вул. Хрещатик, 1</li>
+                    <li><i class="fa-solid fa-clock"></i> Пн - Пт: 10:00 - 20:00<br><span class="work-hours-weekend">Сб - Нд: 11:00 - 18:00</span></li>
+                </ul>
+            </div>
+        </div>            
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitchstron — Про нас</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-gamepad"></i> GLITCH<span>STRON</span></a>
+            <nav class="navigation">
+                <a href="index.html" class="nav-link">Головна</a>
+               
+                <a href="promotions.html" class="nav-link">Акції</a>
+                <a href="new.html" class="nav-link">Новинки</a>
+                <a href="about.html" class="nav-link active">Про нас</a>
+                <a href="contacts.html" class="nav-link">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <button class="action-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="action-btn cart-btn">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="action-btn"><i class="fa-regular fa-user"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Головний контент сторінки "Про нас" -->
+    <main class="about-page-container" style="min-height: auto; padding: 40px 5% 10px 5%; display: flex; flex-direction: column; align-items: center;">
+        
+        <!-- Картка розробника (По центру) -->
+        <div class="developer-card" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); padding: 40px 60px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); backdrop-filter: blur(5px); text-align: center; margin-bottom: 40px; width: 100%; max-width: 800px;">
+            <h1 class="dev-title" style="font-size: 2.5rem; color: #fff; margin-bottom: 15px; font-weight: 700; letter-spacing: 1px;">
+                Розробник сайту GLITCH<span style="color: #6c5ce7;">STRON</span>
+            </h1>
+            <p class="dev-name" style="font-size: 1.8rem; color: #a29bfe; font-weight: 600; margin: 0; text-transform: uppercase; letter-spacing: 2px;">
+                Frodjo Gifler
+            </p>
+        </div>
+
+        <!-- Сітка для трьох карток в один ряд -->
+        <div class="about-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; width: 100%; max-width: 1200px; margin-bottom: 15px;">
+            
+            <!-- Картка 1: Філософія -->
+            <div class="about-card" style="background: rgba(255, 255, 255, 0.02); border-left: 4px solid #6c5ce7; padding: 25px; border-radius: 4px 12px 12px 4px; box-shadow: 0 10px 20px rgba(0,0,0,0.3); display: flex; flex-direction: column; justify-content: flex-start;">
+                <h3 style="color: #fff; font-size: 1.3rem; margin-bottom: 12px; font-weight: 600;">
+                    <i class="fa-solid fa-terminal" style="color: #6c5ce7; margin-right: 8px;"></i> Наша філософія
+                </h3>
+                <p style="color: #b2bec3; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+                    GLITCHSTRON — це не просто цифровий магазин, а простір, створений геймером для геймерів. Ми знаємо ціну кожному віртуальному світу, кожній виграній секунді в симуляторах та кожній пройденій місії.
+                </p>
+            </div>
+
+            <!-- Картка 2: По центру -->
+            <div class="about-card" style="background: rgba(255, 255, 255, 0.02); border-left: 4px solid #00cec9; padding: 25px; border-radius: 4px 12px 12px 4px; box-shadow: 0 10px 20px rgba(0,0,0,0.3); display: flex; flex-direction: column; justify-content: flex-start;">
+                <h3 style="color: #fff; font-size: 1.3rem; margin-bottom: 12px; font-weight: 600;">
+                    <i class="fa-solid fa-bolt" style="color: #00cec9; margin-right: 8px;"></i> Потужний рушій
+                </h3>
+                <p style="color: #b2bec3; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+                    Код сайту оптимізовано під максимальну швидкість відгуку. Ми використовуємо сучасні скрипти для миттєвого оновлення кошика та переходів між категоріями, щоб ніщо не відволікало тебе від вибору гри.
+                </p>
+            </div>
+
+            <!-- Картка 3: Праворуч -->
+            <div class="about-card" style="background: rgba(255, 255, 255, 0.02); border-left: 4px solid #e84393; padding: 25px; border-radius: 4px 12px 12px 4px; box-shadow: 0 10px 20px rgba(0,0,0,0.3); display: flex; flex-direction: column; justify-content: flex-start;">
+                <h3 style="color: #fff; font-size: 1.3rem; margin-bottom: 12px; font-weight: 600;">
+                    <i class="fa-solid fa-layer-group" style="color: #e84393; margin-right: 8px;"></i> Безмежний вибір
+                </h3>
+                <p style="color: #b2bec3; font-size: 0.95rem; line-height: 1.6; margin: 0;">
+                    Від складних реалістичних автомобільних та авіасимуляторів до масштабних стратегій. Ми постійно розширюємо наш каталог, додаючи свіжі новинки та перевірену часом класику.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Нижній великий блок (ПІДНЯТИЙ ЩЕ ВИЩЕ) -->
+        <div class="wide-info-block" style="width: 100%; max-width: 1200px; background: linear-gradient(90deg, rgba(108, 92, 231, 0.15), rgba(0, 206, 201, 0.05)); border: 1px solid rgba(255, 255, 255, 0.05); padding: 25px 40px; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.4); text-align: center; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; margin-top: -5px; margin-bottom: 60px;">
+            <p style="color: #fff; font-size: 1.1rem; font-weight: 500; margin: 0; letter-spacing: 0.5px;">
+                <i class="fa-solid fa-gamepad" style="color: #a29bfe; margin-right: 10px;"></i> Грай за власними правилами, досліджуй нові світи та прокачуй свій скіл разом з GLITCHSTRON.
+            </p>
+            <span style="color: #a29bfe; font-weight: 700; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 2px; border: 1px dashed #6c5ce7; padding: 6px 15px; border-radius: 20px;">
+                Система готова до запуску
+            </span>
+        </div>
+
+    </main>
+
+    <!-- Підвал сайту -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col footer-about">
+                <a href="#" class="logo"><i class="fa-solid fa-gamepad"></i>GLITCH <span>STRON</span></a>
+                <p class="footer-text">
+                    Найкращий магазин ігор для справжніх геймерів! Ліцензійні ключі, низькі ціни та миттєва доставка.
+                </p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>НАВІГАЦІЯ</h3>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="promotions.html">Акції</a></li>
+                    <li><a href="new.html">Новинки</a></li>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>ДОПОМОГА</h3>
+                <ul>
+                    <li><a href="#">Підтримка</a></li>
+                    <li><a href="#">Доставка і оплата</a></li>
+                    <li><a href="#">Повернення</a></li>
+                    <li><a href="#">Гарантія</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-contacts">
+                <h3>КОНТАКТИ</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i> +380 99 123 45 67</li>
+                    <li><i class="fa-solid fa-envelope"></i> support@glitchstron.ua</li>
+                    <li><i class="fa-solid fa-location-dot"></i> м. Київ, вул. Хрещатик, 1</li>
+                    <li><i class="fa-solid fa-clock"></i> Пн - Пт: 10:00 - 20:00<br><span class="work-hours-weekend">Сб - Нд: 11:00 - 18:00</span></li>
+                </ul>
+            </div>
+        </div>            
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

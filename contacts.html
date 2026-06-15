@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitchstron — Контакти</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="display: flex; flex-direction: column; min-height: 100vh; margin: 0; background-color: #080a10;">
+
+    <!-- Шапка сайту -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-gamepad"></i> GLITCH<span>STRON</span></a>
+            <nav class="navigation">
+                <a href="index.html" class="nav-link">Головна</a>
+               
+                <a href="promotions.html" class="nav-link">Акції</a>
+                <a href="new.html" class="nav-link">Новинки</a>
+                <a href="about.html" class="nav-link">Про нас</a>
+                <a href="contacts.html" class="nav-link active">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <button class="action-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="action-btn cart-btn">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="action-btn"><i class="fa-regular fa-user"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Головний контент сторінки Контактів -->
+    <main class="contacts-page-container" style="flex: 1; padding: 40px 5%; display: flex; flex-direction: column; align-items: center;">
+        
+        <!-- Заголовок сторінки (Зроблено зверху по середині) -->
+        <div class="category-title-container" style="text-align: center; margin-bottom: 40px; width: 100%; display: flex; flex-direction: column; align-items: center;">
+            <h1 style="font-size: 2.8rem; color: #fff; text-transform: uppercase; letter-spacing: 2px; margin: 0; font-weight: 800; display: flex; align-items: center; gap: 15px;">
+                <i class="fa-solid fa-headset" style="color: #6c5ce7;"></i> Зв'язок з нами
+            </h1>
+            <!-- Зміщено трохи нижче -->
+            <p style="color: #b2bec3; margin-top: 15px; font-size: 1.1rem; max-width: 600px; line-height: 1.5;">
+                Маєш запитання чи потрібна допомога з ключем? Пиши нам у будь-який час!
+            </p>
+        </div>
+
+        <!-- Форма відправки (Розтягнута на всю ширину червоної рамки) -->
+        <div class="contact-form-container" style="background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.05); padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.4); width: 100%; max-width: 1200px; box-sizing: border-box;">
+            <h3 style="color: #fff; font-size: 1.6rem; margin-top: 0; margin-bottom: 30px; font-weight: 600; letter-spacing: 0.5px;">
+                <i class="fa-regular fa-envelope" style="color: #6c5ce7; margin-right: 10px;"></i> Надіслати повідомлення
+            </h3>
+            
+            <form action="#" style="display: flex; flex-direction: column; gap: 25px; width: 100%;">
+                <!-- Рядок з Ім'ям та Email (Теж розтягуються пропорційно) -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; width: 100%;">
+                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                        <label style="color: #a29bfe; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Твоє Ім'я</label>
+                        <input type="text" placeholder="Нікнейм або ім'я" style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); padding: 14px 18px; border-radius: 8px; color: #fff; font-size: 1rem; outline: none; transition: 0.3s; width: 100%; box-sizing: border-box;" onfocus="this.style.borderColor='#6c5ce7'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                        <label style="color: #a29bfe; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Твій Email</label>
+                        <input type="email" placeholder="example@gmail.com" style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); padding: 14px 18px; border-radius: 8px; color: #fff; font-size: 1rem; outline: none; transition: 0.3s; width: 100%; box-sizing: border-box;" onfocus="this.style.borderColor='#6c5ce7'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+                    </div>
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
+                    <label style="color: #a29bfe; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Тема звернення</label>
+                    <input type="text" placeholder="Проблема з активацією, співпраця тощо" style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); padding: 14px 18px; border-radius: 8px; color: #fff; font-size: 1rem; outline: none; transition: 0.3s; width: 100%; box-sizing: border-box;" onfocus="this.style.borderColor='#6c5ce7'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
+                    <label style="color: #a29bfe; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Текст повідомлення</label>
+                    <textarea rows="6" placeholder="Опиши детально своє питання..." style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); padding: 14px 18px; border-radius: 8px; color: #fff; font-size: 1rem; outline: none; resize: none; transition: 0.3s; width: 100%; box-sizing: border-box;" onfocus="this.style.borderColor='#6c5ce7'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'"></textarea>
+                </div>
+
+                <button type="submit" style="background: #6c5ce7; color: #fff; border: none; padding: 16px; border-radius: 8px; font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: 0.3s; margin-top: 10px; box-shadow: 0 4px 15px rgba(108, 92, 231, 0.4); width: 100%;" onmouseover="this.style.background='#5b4cc4'; this.style.transform='translateY(-2px)'" onmouseout="this.style.background='#6c5ce7'; this.style.transform='translateY(0)'">
+                    Надіслати запит <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i>
+                </button>
+            </form>
+        </div>
+
+    </main>
+
+    <!-- Підвал сайту -->
+    <footer class="footer" style="margin-top: auto;">
+        <div class="footer-container">
+            <div class="footer-col footer-about">
+                <a href="#" class="logo"><i class="fa-solid fa-gamepad"></i>GLITCH <span>STRON</span></a>
+                <p class="footer-text">
+                    Найкращий магазин ігор для справжніх геймерів! Ліцензійні ключі, низькі ціни та миттєва доставка.
+                </p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>НАВІГАЦІЯ</h3>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="promotions.html">Акції</a></li>
+                    <li><a href="new.html">Новинки</a></li>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>ДОПОМОГА</h3>
+                <ul>
+                    <li><a href="#">Підтримка</a></li>
+                    <li><a href="#">Доставка і оплата</a></li>
+                    <li><a href="#">Повернення</a></li>
+                    <li><a href="#">Гарантія</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-contacts">
+                <h3>КОНТАКТИ</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i> +380 99 123 45 67</li>
+                    <li><i class="fa-solid fa-envelope"></i> support@glitchstron.ua</li>
+                    <li><i class="fa-solid fa-location-dot"></i> м. Київ, вул. Хрещатик, 1</li>
+                    <li><i class="fa-solid fa-clock"></i> Пн - Пт: 10:00 - 20:00<br><span class="work-hours-weekend">Сб - Нд: 11:00 - 18:00</span></li>
+                </ul>
+            </div>
+        </div>            
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

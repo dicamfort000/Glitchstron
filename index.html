@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitchstron — Магазин ігор</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            
+            <a href="#" class="logo">
+                <i class="fa-solid fa-gamepad"></i> GLITCH<span>STRON</span>
+            </a>
+            
+            <nav class="navigation">
+                <a href="index.html" class="nav-link">Головна</a>
+                
+                <a href="promotions.html" class="nav-link">Акції</a>
+                <a href="new.html" class="nav-link">Новинки</a>
+                <a href="about.html" class="nav-link">Про нас</a>
+                <a href="contacts.html" class="nav-link">Контакти</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="action-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                
+                <button class="action-btn cart-btn">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span class="cart-badge">3</span> </button>
+                
+                <button class="action-btn"><i class="fa-regular fa-user"></i></button>
+            </div>
+
+        </div>
+    </header>
+
+    <div class="slider-container">
+        <button class="arrow prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="arrow next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+
+        <div class="slide active slide-1">
+            <div class="slide-content">
+                <span class="badge">НОВИНКА</span>
+                <h1 class="main-title">ELDEN RING</h1>
+                <p class="subtitle">SHADOW OF THE ERDTREE</p>
+                <p class="description">
+                    Вирушайте у нову пригоду в похмурий світ повний небезпек, таємниць і могутніх ворогів.
+                </p>
+                <div class="purchase-zone">
+                    <button class="buy-btn">
+                        КУПИТИ ЗАРАЗ <span class="arrow-icon">&rarr;</span>
+                    </button>
+                    <span class="price">1 299 грн</span>
+                </div>
+            </div>
+            <div class="slide-image" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU_cspEzfgMdenwt0VS7QHBJCOdWaVkrXyvA&s');">
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+
+        <div class="slide slide-2">
+            <div class="slide-content">
+                <span class="badge">REKOMЕНДУЄМО</span>
+                <h1 class="main-title">FORZA HORIZON 5</h1>
+                <p class="subtitle">PREMIUM EDITION</p>
+                <p class="description">Досліджуйте яскраві та відкриті світи Мексики за кермом сотень найкращих автомобілів світу у драйвових та безмежних перегонах.</p>
+                <div class="purchase-zone">
+                    <button class="buy-btn">КУПИТИ ЗАРАЗ &rarr;</button>
+                    <span class="price">1 199 грн</span>
+                </div>
+            </div>
+            <div class="slide-image" style="background-image: url('https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png');">
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+
+        <div class="slide slide-3">
+            <div class="slide-content">
+                <span class="badge">ГОРЯЧЕ</span>
+                <h1 class="main-title">RESIDENT EVIL 4</h1>
+                <p class="subtitle">REMAKE</p>
+                <p class="description">Переосмислений легендарний хорор про порятунок доньки президента з моторошного європейського селища. Неймовірна графіка та атмосфера страху.</p>
+                <div class="purchase-zone">
+                    <button class="buy-btn">КУПИТИ ЗАРАЗ &rarr;</button>
+                    <span class="price">950 грн</span>
+                </div>
+            </div>
+            <div class="slide-image" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPjJIuIq54wcW2n1UyrqXj8r_B35R6bzOB-A&s');">
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+
+        <div class="slide slide-4">
+            <div class="slide-content">
+                <span class="badge">RPG ХІТ</span>
+                <h1 class="main-title">BALDUR'S GATE 3</h1>
+                <p class="subtitle">DIGITAL DELUXE EDITION</p>
+                <p class="description">Пориньте у світ Забутих Королівств, де кожне ваше рішення впливає на долю героїв та самого світу в цій глибокій рольовій пригоді.</p>
+                <div class="purchase-zone">
+                    <button class="buy-btn">КУПИТИ ЗАРАЗ &rarr;</button>
+                    <span class="price">899 грн</span>
+                </div>
+            </div>
+            <div class="slide-image" style="background-image: url('https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png');">
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+
+        <div class="dots-container">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+
+    <div class="menu-row-1">
+    <div class="block-1 cat-action"><i class="fa-solid fa-crosshairs"></i>Екшн</div>
+    <div class="block-2 cat-shooter"><i class="fa-solid fa-bullseye"></i>Шутери</div>
+    <div class="block-3 cat-racing"><i class="fa-solid fa-circle-dot"></i>Гонки</div>
+    <div class="block-4 cat-strategy"><i class="fa-solid fa-shield-halved"></i>Стратегії</div> 
+    <div class="block-5 cat-simulation"><i class="fa-solid fa-gamepad"></i>Симулятори</div>
+    
+</div>
+
+    <div class="top-games-section">
+        <h2 class="section-title">Топ ігор</h2>
+
+        <div class="games-row">
+            <div class="game-card">
+                <div class="game-cover" style="background-image: url('https://img.redbull.com/images/c_crop,x_1015,y_0,h_1320,w_990/c_fill,g_auto,w_450,h_600/q_auto,f_auto/redbullcom/2025/8/11/dcusojkfgapu4zxe3gtb/minecraft-landscape');"></div>
+                <div class="game-info">
+                    <h3 class="game-name">Minecraft</h3>
+                    <p class="game-platform">PC &bull; Ключ</p>
+                    <div class="game-bottom">
+                        <span class="game-price">289 грн</span>
+                        <button class="cart-btn">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-2">
+                <div class="game-cover-2" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/library_600x900_2x.jpg');"></div>
+                <div class="game-info-2">
+                    <h3 class="game-name-2">Grand Theft Auto V</h3>
+                    <p class="game-platform-2">PC &bull; Ключ</p>
+                    <div class="game-bottom-2">
+                        <span class="game-price-2">599 грн</span>
+                        <button class="cart-btn-2">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-3">
+                <div class="game-cover-3" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900_2x.jpg');"></div>
+                <div class="game-info-3">
+                    <h3 class="game-name-3">Cyberpunk 2077</h3>
+                    <p class="game-platform-3">PC &bull; Ключ</p>
+                    <div class="game-bottom-3">
+                        <span class="game-price-3">799 грн</span>
+                        <button class="cart-btn-3">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-4">
+                <div class="game-cover-4" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900_2x.jpg');"></div>
+                <div class="game-info-4">
+                    <h3 class="game-name-4">The Witcher 3: Wild Hunt</h3>
+                    <p class="game-platform-4">PC &bull; Ключ</p>
+                    <div class="game-bottom-4">
+                        <span class="game-price-4">650 грн</span>
+                        <button class="cart-btn-4">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card-5">
+                <div class="game-cover-5" style="background-image: url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900_2x.jpg');"></div>
+                <div class="game-info-5">
+                    <h3 class="game-name-5">Red Dead Redemption 2</h3>
+                    <p class="game-platform-5">PC &bull; Ключ</p>
+                    <div class="game-bottom-5">
+                        <span class="game-price-5">899 грн</span>
+                        <button class="cart-btn-5">&#128722;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            
+            <div class="footer-col footer-about">
+                <a href="#" class="logo"><i class="fa-solid fa-gamepad"></i>GLITCH <span>STRON</span></a>
+                <p class="footer-text">
+                    Найкращий магазин ігор для справжніх геймерів! Ліцензійні ключі, низькі ціни та миттєва доставка.
+                </p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>НАВІГАЦІЯ</h3>
+                <ul>
+                    <li><a href="#">Головна</a></li>
+                    <li><a href="#">Каталог</a></li>
+                    <li><a href="#">Акції</a></li>
+                    <li><a href="#">Новинки</a></li>
+                    <li><a href="#">Про нас</a></li>
+                    <li><a href="#">Контакти</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>ДОПОМОГА</h3>
+                <ul>
+                    <li><a href="#">Підтримка</a></li>
+                    <li><a href="#">Доставка і оплата</a></li>
+                    <li><a href="#">Повернення</a></li>
+                    <li><a href="#">Гарантія</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-contacts">
+                <h3>КОНТАКТИ</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i> +380 99 123 45 67</li>
+                    <li><i class="fa-solid fa-envelope"></i> support@glitchstron.ua</li>
+                    <li><i class="fa-solid fa-location-dot"></i> м. Київ, вул. Хрещатик, 1</li>
+                    <li><i class="fa-solid fa-clock"></i> Пн - Пт: 10:00 - 20:00<br><span class="work-hours-weekend">Сб - Нд: 11:00 - 18:00</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="copyright">&copy; 2026 GLITCH STRON. Усі права захищені.</p>
+                <div class="payment-methods">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-apple-pay"></i>
+                    <i class="fa-brands fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
